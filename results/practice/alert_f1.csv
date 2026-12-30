@@ -1,0 +1,5 @@
+language,event,place,severity,duration_weeks,reliability,average
+All,1.0,1.0,1.0,0.931,0.953,0.977
+English,1.0,1.0,1.0,1.0,0.928,0.986
+Roman Urdu,1.0,1.0,1.0,0.749,1.0,0.95
+Urdu,1.0,1.0,1.0,1.0,0.928,0.986

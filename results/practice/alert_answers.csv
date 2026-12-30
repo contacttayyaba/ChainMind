@@ -1,0 +1,61 @@
+﻿id,language,real_event,guess_event,real_place,guess_place,real_severity,guess_severity,real_duration_weeks,guess_duration_weeks,real_reliability,guess_reliability
+2,English,demand_surge,demand_surge,Gulpur,Gulpur,high,high,4,4,reliable,reliable
+3,English,demand_surge,demand_surge,Sitara Town,Sitara Town,low,low,2,2,reliable,reliable
+4,English,demand_surge,demand_surge,Chandnagar,Chandnagar,medium,medium,5,5,reliable,reliable
+6,English,demand_surge,demand_surge,Zarbagh,Zarbagh,medium,medium,4,4,reliable,reliable
+8,English,demand_surge,demand_surge,Sitara Town,Sitara Town,high,high,3,3,reliable,reliable
+12,English,demand_surge,demand_surge,Noorabad,Noorabad,high,high,3,3,unreliable,unreliable
+14,English,demand_surge,demand_surge,Gulpur,Gulpur,high,high,5,5,unreliable,reliable
+16,English,factory_shutdown,factory_shutdown,Noorabad,Noorabad,high,high,4,4,reliable,reliable
+17,English,factory_shutdown,factory_shutdown,Zarbagh,Zarbagh,low,low,1,1,reliable,reliable
+18,English,factory_shutdown,factory_shutdown,Gulpur,Gulpur,high,high,3,3,reliable,reliable
+20,English,factory_shutdown,factory_shutdown,Sitara Town,Sitara Town,high,high,5,5,reliable,reliable
+24,English,factory_shutdown,factory_shutdown,Noorabad,Noorabad,medium,medium,4,4,reliable,reliable
+26,English,factory_shutdown,factory_shutdown,Chandnagar,Chandnagar,high,high,4,4,unreliable,unreliable
+29,English,transport_block,transport_block,Zarbagh,Zarbagh,high,high,3,3,reliable,reliable
+31,English,transport_block,transport_block,Noorabad,Noorabad,medium,medium,4,4,reliable,reliable
+32,English,transport_block,transport_block,Sitara Town,Sitara Town,low,low,2,2,reliable,reliable
+33,English,transport_block,transport_block,Gulpur,Gulpur,high,high,4,4,reliable,reliable
+35,English,transport_block,transport_block,Chandnagar,Chandnagar,medium,medium,3,3,reliable,reliable
+38,English,transport_block,transport_block,Sitara Town,Sitara Town,high,high,4,4,unreliable,unreliable
+40,English,transport_block,transport_block,Noorabad,Noorabad,medium,medium,2,2,unreliable,unreliable
+42,Roman Urdu,demand_surge,demand_surge,Noorabad,Noorabad,high,high,5,5,reliable,reliable
+43,Roman Urdu,demand_surge,demand_surge,Rahimkot,Rahimkot,low,low,2,2,reliable,reliable
+44,Roman Urdu,demand_surge,demand_surge,Zarbagh,Zarbagh,high,high,3,3,reliable,reliable
+46,Roman Urdu,demand_surge,demand_surge,Sitara Town,Sitara Town,medium,medium,3,3,reliable,reliable
+48,Roman Urdu,demand_surge,demand_surge,Rahimkot,Rahimkot,medium,medium,5,5,reliable,reliable
+52,Roman Urdu,demand_surge,demand_surge,Sitara Town,Sitara Town,high,high,3,3,unreliable,unreliable
+54,Roman Urdu,demand_surge,demand_surge,Noorabad,Noorabad,high,high,6,3,unreliable,unreliable
+56,Roman Urdu,factory_shutdown,factory_shutdown,Rahimkot,Rahimkot,high,high,5,5,reliable,reliable
+58,Roman Urdu,factory_shutdown,factory_shutdown,Zarbagh,Zarbagh,medium,medium,4,4,reliable,reliable
+59,Roman Urdu,factory_shutdown,factory_shutdown,Sitara Town,Sitara Town,low,low,2,2,reliable,reliable
+60,Roman Urdu,factory_shutdown,factory_shutdown,Chandnagar,Chandnagar,high,high,3,3,reliable,reliable
+62,Roman Urdu,factory_shutdown,factory_shutdown,Noorabad,Noorabad,high,high,3,3,reliable,reliable
+65,Roman Urdu,factory_shutdown,factory_shutdown,Sitara Town,Sitara Town,high,high,4,4,unreliable,unreliable
+67,Roman Urdu,factory_shutdown,factory_shutdown,Noorabad,Noorabad,medium,medium,2,2,unreliable,unreliable
+69,Roman Urdu,transport_block,transport_block,Sitara Town,Sitara Town,high,high,4,4,reliable,reliable
+71,Roman Urdu,transport_block,transport_block,Chandnagar,Chandnagar,high,high,3,3,reliable,reliable
+73,Roman Urdu,transport_block,transport_block,Noorabad,Noorabad,medium,medium,5,5,reliable,reliable
+74,Roman Urdu,transport_block,transport_block,Chandnagar,Chandnagar,low,low,2,2,reliable,reliable
+77,Roman Urdu,transport_block,transport_block,Rahimkot,Rahimkot,medium,medium,4,4,reliable,reliable
+79,Roman Urdu,transport_block,transport_block,Gulpur,Gulpur,high,high,4,3,unreliable,unreliable
+82,Urdu,demand_surge,demand_surge,Rahimkot,Rahimkot,medium,medium,3,3,reliable,reliable
+83,Urdu,demand_surge,demand_surge,Gulpur,Gulpur,low,low,1,1,reliable,reliable
+84,Urdu,demand_surge,demand_surge,Sitara Town,Sitara Town,high,high,5,5,reliable,reliable
+86,Urdu,demand_surge,demand_surge,Chandnagar,Chandnagar,medium,medium,4,4,reliable,reliable
+88,Urdu,demand_surge,demand_surge,Gulpur,Gulpur,high,high,3,3,reliable,reliable
+92,Urdu,demand_surge,demand_surge,Gulpur,Gulpur,high,high,3,3,unreliable,unreliable
+94,Urdu,demand_surge,demand_surge,Zarbagh,Zarbagh,high,high,6,6,unreliable,unreliable
+96,Urdu,factory_shutdown,factory_shutdown,Sitara Town,Sitara Town,high,high,3,3,reliable,reliable
+98,Urdu,factory_shutdown,factory_shutdown,Noorabad,Noorabad,high,high,5,5,reliable,reliable
+99,Urdu,factory_shutdown,factory_shutdown,Zarbagh,Zarbagh,low,low,3,3,reliable,reliable
+100,Urdu,factory_shutdown,factory_shutdown,Rahimkot,Rahimkot,medium,medium,3,3,reliable,reliable
+104,Urdu,factory_shutdown,factory_shutdown,Zarbagh,Zarbagh,medium,medium,5,5,reliable,reliable
+106,Urdu,factory_shutdown,factory_shutdown,Gulpur,Gulpur,high,high,5,5,unreliable,unreliable
+109,Urdu,transport_block,transport_block,Rahimkot,Rahimkot,high,high,4,4,reliable,reliable
+110,Urdu,transport_block,transport_block,Zarbagh,Zarbagh,low,low,2,2,reliable,reliable
+111,Urdu,transport_block,transport_block,Sitara Town,Sitara Town,medium,medium,3,3,reliable,reliable
+113,Urdu,transport_block,transport_block,Chandnagar,Chandnagar,high,high,5,5,reliable,reliable
+117,Urdu,transport_block,transport_block,Zarbagh,Zarbagh,medium,medium,4,4,reliable,reliable
+118,Urdu,transport_block,transport_block,Chandnagar,Chandnagar,high,high,4,4,unreliable,unreliable
+120,Urdu,transport_block,transport_block,Sitara Town,Sitara Town,medium,medium,2,2,unreliable,reliable

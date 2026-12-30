@@ -1,0 +1,121 @@
+﻿id,split,language,text,event,place,severity,duration_weeks,reliability
+1,build,English,Provincial Health Office: flu cases in Noorabad are rising. Hospitals expect about 50 percent more demand for fever medicine for three weeks.,demand_surge,Noorabad,medium,3,reliable
+2,test,English,Official notice: dengue outbreak confirmed in Gulpur. Need for fever tablets is likely to almost double for the next four weeks.,demand_surge,Gulpur,high,4,reliable
+3,test,English,"The district health officer of Sitara Town reports a small rise in seasonal fever. Pharmacies may sell slightly more, about a quarter extra, for two weeks.",demand_surge,Sitara Town,low,2,reliable
+4,test,English,"After the heavy rain, Chandnagar hospital has confirmed many viral fever patients. Medicine use should be about one and a half times normal for five weeks.",demand_surge,Chandnagar,medium,5,reliable
+5,build,English,Health ministry bulletin: a serious malaria wave has reached Rahimkot. Clinics will need nearly twice the usual medicine for six weeks.,demand_surge,Rahimkot,high,6,reliable
+6,test,English,"The Zarbagh Pharmacists Association, using sales data from all its members, says orders will be around half as much again for four weeks.",demand_surge,Zarbagh,medium,4,reliable
+7,build,English,City hospital Noorabad expects a slightly busier week because of the marathon. Medicine demand may go up by around 25 percent for one week only.,demand_surge,Noorabad,low,1,reliable
+8,test,English,Emergency declared by the Sitara Town health office after floods. Demand for basic medicine is expected to be almost double for three weeks.,demand_surge,Sitara Town,high,3,reliable
+9,build,English,Gulpur district hospital confirmed a measles cluster. Fever medicine sales are expected to be 50 percent higher for two weeks.,demand_surge,Gulpur,medium,2,reliable
+10,build,English,Verified by the World Relief Team and the local health office: a heat emergency in Chandnagar will nearly double medicine demand for five weeks.,demand_surge,Chandnagar,high,5,reliable
+11,build,English,"Forwarded many times: a new virus is spreading in Rahimkot!!! Buy all the fever medicine you can, demand will double for four weeks. Share with everyone!",demand_surge,Rahimkot,high,4,unreliable
+12,test,English,My cousin heard that Noorabad hospitals are full and medicine will sell at double speed for three weeks. No one from the hospital has confirmed it.,demand_surge,Noorabad,high,3,unreliable
+13,build,English,An unnamed page claims Zarbagh will need 50 percent more medicine for two weeks. The health office has said this report is not true.,demand_surge,Zarbagh,medium,2,unreliable
+14,test,English,SHOCKING NEWS they are hiding from you: Gulpur demand will double for five weeks! Stock up before midnight! Source: a friend.,demand_surge,Gulpur,high,5,unreliable
+15,build,English,The factory manager in Rahimkot confirmed that one of two production lines will stop for two weeks for repairs. Output will be cut by half.,factory_shutdown,Rahimkot,medium,2,reliable
+16,test,English,Official statement from the Noorabad plant: all production will stop for four weeks after a fire damaged the main power unit.,factory_shutdown,Noorabad,high,4,reliable
+17,test,English,Zarbagh plant notice: a short maintenance job will reduce output by about a quarter for one week.,factory_shutdown,Zarbagh,low,1,reliable
+18,test,English,The drug inspector has sealed the Gulpur medicine factory for three weeks. No production is allowed until the inspection ends.,factory_shutdown,Gulpur,high,3,reliable
+19,build,English,"Company letter to all buyers: because raw material is late, our Chandnagar factory will run at half capacity for five weeks.",factory_shutdown,Chandnagar,medium,5,reliable
+20,test,English,Sitara Town factory workers have started a legal strike. The company confirmed that production is fully stopped and expects this to last five weeks.,factory_shutdown,Sitara Town,high,5,reliable
+21,build,English,"Power cuts will slightly lower output at the Gulpur plant, by about 25 percent, for three weeks, says the plant director.",factory_shutdown,Gulpur,low,3,reliable
+22,build,English,Flood water has entered the Rahimkot factory. The owner and the city office both confirm a complete shutdown for four weeks.,factory_shutdown,Rahimkot,high,4,reliable
+23,build,English,"The Sitara Town plant is replacing old machines. According to its public schedule, only half of normal production will be made for three weeks.",factory_shutdown,Sitara Town,medium,3,reliable
+24,test,English,"In a signed notice, the Noorabad factory says a boiler problem will cut production by 50 percent for four weeks.",factory_shutdown,Noorabad,medium,4,reliable
+25,build,English,Someone on Facebook says the Zarbagh factory is closed for six weeks. The factory's own page says work is going on as normal.,factory_shutdown,Zarbagh,high,6,unreliable
+26,test,English,"BREAKING!!! Chandnagar medicine factory shut for four weeks, trust me, I saw one worker going home early. Forward this to all shops.",factory_shutdown,Chandnagar,high,4,unreliable
+27,build,English,There is talk in the market that the Gulpur plant will work at half speed for three weeks. Nobody knows where this story started.,factory_shutdown,Gulpur,medium,3,unreliable
+28,build,English,Highway police: the main bridge near Chandnagar has collapsed. The road is fully closed to trucks for two weeks.,transport_block,Chandnagar,high,2,reliable
+29,test,English,Official traffic notice: a landslide has completely blocked the Zarbagh road. It will take three weeks to clear.,transport_block,Zarbagh,high,3,reliable
+30,build,English,The road authority says one of two lanes near Rahimkot is closed for one week. Truck traffic will move at about half speed.,transport_block,Rahimkot,medium,1,reliable
+31,test,English,Transport department: repair work on the Noorabad highway will let only half of the trucks pass each day for four weeks.,transport_block,Noorabad,medium,4,reliable
+32,test,English,The Sitara Town road office announces small repairs. Trucks may face minor delays for two weeks.,transport_block,Sitara Town,low,2,reliable
+33,test,English,The truck owners' union has signed and published a strike notice. No goods trucks will run through Gulpur for four weeks.,transport_block,Gulpur,high,4,reliable
+34,build,English,"Light fog is expected near Noorabad for three weeks, says the weather office. Deliveries may be a little slower.",transport_block,Noorabad,low,3,reliable
+35,test,English,The city government confirms that about half of the trucks to Chandnagar will be stopped at checkpoints for three weeks.,transport_block,Chandnagar,medium,3,reliable
+36,build,English,"Gulpur road works: one side of the road is shut for five weeks, so capacity is down by half, according to the highway authority.",transport_block,Gulpur,medium,5,reliable
+37,build,English,Flood damage confirmed by the highway authority: the Rahimkot route is closed to all goods traffic for five weeks.,transport_block,Rahimkot,high,5,reliable
+38,test,English,A voice message is going around that all roads to Sitara Town will be closed for four weeks. The highway police say the roads are open.,transport_block,Sitara Town,high,4,unreliable
+39,build,English,URGENT forward this now! Zarbagh road closed for three weeks!! Order everything today or you will get nothing!!!,transport_block,Zarbagh,high,3,unreliable
+40,test,English,One driver at a tea shop said half the trucks to Noorabad may stop for two weeks. There is no notice from any office.,transport_block,Noorabad,medium,2,unreliable
+41,build,Roman Urdu,Zila health office Gulpur ne tasdeeq ki hai ke bukhar ke mareez barh rahe hain. Char haftay tak dawai ki demand taqreeban 50 feesad zyada rahegi.,demand_surge,Gulpur,medium,4,reliable
+42,test,Roman Urdu,Sarkari ailaan: Noorabad mein dengue phail gaya hai. Aglay paanch haftay dawai ki zaroorat taqreeban dugni ho jayegi.,demand_surge,Noorabad,high,5,reliable
+43,test,Roman Urdu,Rahimkot hospital ke mutabiq mausam badalne se mareez thore se barhe hain. Do haftay demand takreeban 25 feesad zyada hogi.,demand_surge,Rahimkot,low,2,reliable
+44,test,Roman Urdu,Mehkma sehat ne Zarbagh mein malaria emergency laga di hai. Teen haftay tak dawai almost double chahiye hogi.,demand_surge,Zarbagh,high,3,reliable
+45,build,Roman Urdu,Selaab ke baad Chandnagar ke sarkari hospital ne bataya ke do haftay tak dawai ki demand dugni ke qareeb rahegi.,demand_surge,Chandnagar,high,2,reliable
+46,test,Roman Urdu,Sitara Town pharmacy association ki report: teen haftay tak bukhar ki dawai aam dinon se deirh guna bikegi.,demand_surge,Sitara Town,medium,3,reliable
+47,build,Roman Urdu,Noorabad civil hospital ne confirm kiya hai ke is haftay aankhon aur bukhar ke mareez zyada hain. Aik hafta demand 50 feesad barhegi.,demand_surge,Noorabad,medium,1,reliable
+48,test,Roman Urdu,"Health department Rahimkot: viral bukhar ki lehar paanch haftay chalegi, dawai ki demand aadhi mazeed barh jayegi.",demand_surge,Rahimkot,medium,5,reliable
+49,build,Roman Urdu,"Zarbagh ke health officer ka kehna hai ke school khulne par teen haftay demand mein mamooli izafa hoga, taqreeban aik chauthai.",demand_surge,Zarbagh,low,3,reliable
+50,build,Roman Urdu,Mehkma sehat ka notice: Gulpur mein flu ki shadeed wave hai. Chhay haftay tak demand taqreeban double rahegi.,demand_surge,Gulpur,high,6,reliable
+51,build,Roman Urdu,"Bhai jaldi karo!!! Chandnagar mein nayi bemari aa gayi hai, char haftay dawai double bikegi. Sab groups mein forward karo!",demand_surge,Chandnagar,high,4,unreliable
+52,test,Roman Urdu,"Suna hai Sitara Town mein teen haftay dawai ki demand dugni ho jayegi. Kis ne kaha, yeh kisi ko nahi pata.",demand_surge,Sitara Town,high,3,unreliable
+53,build,Roman Urdu,Facebook par kisi ne likha hai ke Rahimkot mein do haftay 50 feesad zyada dawai lagegi. Hospital ne is khabar ko ghalat kaha hai.,demand_surge,Rahimkot,medium,2,unreliable
+54,test,Roman Urdu,"Mere dost ke dost ne bataya Noorabad mein 6 haftay demand double hogi, sab chhupa rahe hain! Abhi stock bhar lo!!",demand_surge,Noorabad,high,6,unreliable
+55,build,Roman Urdu,Gulpur factory ke malik ne likh kar bataya hai ke aag lagne ki wajah se do haftay kaam bilkul band rahega.,factory_shutdown,Gulpur,high,2,reliable
+56,test,Roman Urdu,Drug inspector ne Rahimkot ki dawai factory seal kar di hai. Paanch haftay tak koi production nahi hogi.,factory_shutdown,Rahimkot,high,5,reliable
+57,build,Roman Urdu,"Noorabad plant ka notice: aik line kharab hai, teen haftay sirf aadhi production hogi.",factory_shutdown,Noorabad,medium,3,reliable
+58,test,Roman Urdu,"Zarbagh factory ne sab khareedaron ko khat bheja hai ke raw material kam hai, char haftay aadhi capacity par kaam hoga.",factory_shutdown,Zarbagh,medium,4,reliable
+59,test,Roman Urdu,Sitara Town plant mein mamooli marammat hogi. Manager ke mutabiq do haftay production taqreeban 25 feesad kam rahegi.,factory_shutdown,Sitara Town,low,2,reliable
+60,test,Roman Urdu,Company ne confirm kiya hai ke Chandnagar factory mein hartal hai aur teen haftay production mukammal band rahegi.,factory_shutdown,Chandnagar,high,3,reliable
+61,build,Roman Urdu,"Bijli ke masle ki wajah se Gulpur factory paanch haftay aadhi raftaar se chalegi, yeh baat plant director ne press ko batayi.",factory_shutdown,Gulpur,medium,5,reliable
+62,test,Roman Urdu,"Sarkari notice: Noorabad ki factory safety inspection fail kar gayi, is liye teen haftay ke liye poori tarah band hai.",factory_shutdown,Noorabad,high,3,reliable
+63,build,Roman Urdu,"Chandnagar factory ka ailaan: machine ki safai ki wajah se aik hafta production thori kam, yani aik chauthai kam hogi.",factory_shutdown,Chandnagar,low,1,reliable
+64,build,Roman Urdu,Selaab ka pani Zarbagh factory mein aa gaya hai. Shehar ki intezamia ne char haftay ki mukammal bandish ki tasdeeq ki hai.,factory_shutdown,Zarbagh,high,4,reliable
+65,test,Roman Urdu,Kisi ne status lagaya hai ke Sitara Town factory char haftay ke liye band ho gayi. Factory ne kaha hai ke kaam mamool ke mutabiq chal raha hai.,factory_shutdown,Sitara Town,high,4,unreliable
+66,build,Roman Urdu,"Breaking news!!! Rahimkot factory 6 haftay band, pakki khabar hai, abhi sab ko bhejo aur maal utha lo!",factory_shutdown,Rahimkot,high,6,unreliable
+67,test,Roman Urdu,Bazaar mein baat chal rahi hai ke Noorabad factory do haftay aadha kaam karegi. Koi saboot nahi hai.,factory_shutdown,Noorabad,medium,2,unreliable
+68,build,Roman Urdu,Highway police ke mutabiq Rahimkot ka pul toot gaya hai. Teen haftay tak trucks ke liye rasta mukammal band hai.,transport_block,Rahimkot,high,3,reliable
+69,test,Roman Urdu,Truck union ne likhit notice diya hai: Sitara Town ki taraf char haftay koi goods truck nahi chalega.,transport_block,Sitara Town,high,4,reliable
+70,build,Roman Urdu,"Road authority: Gulpur road par kaam ho raha hai, do haftay sirf aadhay trucks guzar sakenge.",transport_block,Gulpur,medium,2,reliable
+71,test,Roman Urdu,Chandnagar road par landslide hui hai. Sarkari team ne kaha hai ke rasta teen haftay poori tarah band rahega.,transport_block,Chandnagar,high,3,reliable
+72,build,Roman Urdu,"Traffic police Zarbagh ne bataya ke aik lane band hai, aik hafta trucks aadhi raftaar se chalenge.",transport_block,Zarbagh,medium,1,reliable
+73,test,Roman Urdu,Transport department ka ailaan: Noorabad highway par paanch haftay marammat hogi aur aadhay trucks ko rokna parega.,transport_block,Noorabad,medium,5,reliable
+74,test,Roman Urdu,"Mausam ke daftar ke mutabiq Chandnagar mein do haftay halki dhund hogi, trucks thori der se pohanchenge.",transport_block,Chandnagar,low,2,reliable
+75,build,Roman Urdu,Selaab se Zarbagh ka rasta beh gaya hai. Highway authority ne paanch haftay ke liye har qisam ki goods traffic band kar di hai.,transport_block,Zarbagh,high,5,reliable
+76,build,Roman Urdu,Sitara Town road par chhoti marammat hai. Road office ke mutabiq teen haftay mamooli der ho sakti hai.,transport_block,Sitara Town,low,3,reliable
+77,test,Roman Urdu,Shehri hukumat ne tasdeeq ki hai ke Rahimkot jane walay aadhay trucks char haftay checkpoints par roke jayenge.,transport_block,Rahimkot,medium,4,reliable
+78,build,Roman Urdu,Yaar suna hai Noorabad ke saare raste teen haftay band hain. Police keh rahi hai raste khule hain lekin forward kar do.,transport_block,Noorabad,high,3,unreliable
+79,test,Roman Urdu,JALDI PARHEIN!!! Gulpur road 4 haftay band ho raha hai!! Aaj hi sab order kar do warna pachtaoge!!!,transport_block,Gulpur,high,4,unreliable
+80,build,Roman Urdu,Aik driver keh raha tha ke shayad Chandnagar ke aadhay trucks teen haftay na chalein. Kisi daftar ne kuch nahi kaha.,transport_block,Chandnagar,medium,3,unreliable
+81,build,Urdu,محکمہ صحت نے زرباغ میں ڈینگی کی وبا کی تصدیق کی ہے۔ چار ہفتے تک دوا کی مانگ تقریباً دگنی رہے گی۔,demand_surge,Zarbagh,high,4,reliable
+82,test,Urdu,رحیم کوٹ کے سرکاری ہسپتال کے مطابق بخار کے مریض بڑھ رہے ہیں۔ تین ہفتے تک دوا کی مانگ پچاس فیصد زیادہ ہوگی۔,demand_surge,Rahimkot,medium,3,reliable
+83,test,Urdu,گل پور کے ضلعی صحت افسر نے بتایا کہ موسم کی وجہ سے ایک ہفتہ دوا کی مانگ میں معمولی اضافہ، تقریباً پچیس فیصد، ہوگا۔,demand_surge,Gulpur,low,1,reliable
+84,test,Urdu,سرکاری اعلان: ستارہ ٹاؤن میں سیلاب کے بعد پانچ ہفتے تک دوا کی ضرورت تقریباً دگنی ہو جائے گی۔,demand_surge,Sitara Town,high,5,reliable
+85,build,Urdu,نورآباد کی فارمیسی ایسوسی ایشن نے فروخت کے اعداد دیکھ کر بتایا کہ دو ہفتے دوا عام دنوں سے ڈیڑھ گنا بکے گی۔,demand_surge,Noorabad,medium,2,reliable
+86,test,Urdu,چاند نگر کے محکمہ صحت نے وائرل بخار کی لہر کی تصدیق کی ہے۔ چار ہفتے مانگ میں پچاس فیصد اضافہ متوقع ہے۔,demand_surge,Chandnagar,medium,4,reliable
+87,build,Urdu,زرباغ ہسپتال کا کہنا ہے کہ دو ہفتے مریض کچھ زیادہ ہوں گے اور دوا کی مانگ ایک چوتھائی بڑھ سکتی ہے۔,demand_surge,Zarbagh,low,2,reliable
+88,test,Urdu,محکمہ صحت کا نوٹس: گل پور میں ملیریا ایمرجنسی نافذ ہے۔ تین ہفتے تک دوا تقریباً دگنی درکار ہوگی۔,demand_surge,Gulpur,high,3,reliable
+89,build,Urdu,رحیم کوٹ میں شدید گرمی کی ایمرجنسی ہے۔ سرکاری ہسپتال نے دو ہفتے تقریباً دگنی مانگ کی تصدیق کی ہے۔,demand_surge,Rahimkot,high,2,reliable
+90,build,Urdu,وزارت صحت کے بلیٹن کے مطابق نورآباد میں فلو تیزی سے پھیل رہا ہے۔ چار ہفتے دوا کی مانگ دگنی کے قریب ہوگی۔,demand_surge,Noorabad,high,4,reliable
+91,build,Urdu,فوری شیئر کریں!!! ستارہ ٹاؤن میں خطرناک وائرس آ گیا ہے، چار ہفتے دوا دگنی بکے گی، ابھی ساری دوا خرید لیں!,demand_surge,Sitara Town,high,4,unreliable
+92,test,Urdu,سنا ہے گل پور میں تین ہفتے دوا کی مانگ دگنی ہو جائے گی۔ ہسپتال نے ایسی کسی بات کی تصدیق نہیں کی۔,demand_surge,Gulpur,high,3,unreliable
+93,build,Urdu,ایک نامعلوم پیج کا دعویٰ ہے کہ چاند نگر میں پانچ ہفتے پچاس فیصد زیادہ دوا لگے گی۔ محکمہ صحت نے اسے جھوٹ قرار دیا ہے۔,demand_surge,Chandnagar,medium,5,unreliable
+94,test,Urdu,میرے پڑوسی نے بتایا کہ زرباغ میں چھ ہفتے دوا دگنی چاہیے ہوگی، سب یہ بات چھپا رہے ہیں! جلدی سٹاک کر لیں!!,demand_surge,Zarbagh,high,6,unreliable
+95,build,Urdu,چاند نگر کی فیکٹری کے مالک نے تحریری اطلاع دی ہے کہ آگ لگنے کی وجہ سے دو ہفتے پیداوار مکمل بند رہے گی۔,factory_shutdown,Chandnagar,high,2,reliable
+96,test,Urdu,ڈرگ انسپکٹر نے ستارہ ٹاؤن کی دوا فیکٹری سیل کر دی ہے۔ تین ہفتے کوئی پیداوار نہیں ہوگی۔,factory_shutdown,Sitara Town,high,3,reliable
+97,build,Urdu,گل پور پلانٹ کا نوٹس: ایک لائن خراب ہے، اس لیے چار ہفتے صرف آدھی پیداوار ہوگی۔,factory_shutdown,Gulpur,medium,4,reliable
+98,test,Urdu,کمپنی نے تصدیق کی ہے کہ نورآباد فیکٹری میں ہڑتال کی وجہ سے پانچ ہفتے کام مکمل بند رہے گا۔,factory_shutdown,Noorabad,high,5,reliable
+99,test,Urdu,زرباغ فیکٹری کے مینیجر کے مطابق معمولی مرمت کی وجہ سے تین ہفتے پیداوار تقریباً پچیس فیصد کم رہے گی۔,factory_shutdown,Zarbagh,low,3,reliable
+100,test,Urdu,رحیم کوٹ فیکٹری نے خریداروں کو خط لکھا ہے کہ خام مال کم ہے، تین ہفتے آدھی گنجائش پر کام ہوگا۔,factory_shutdown,Rahimkot,medium,3,reliable
+101,build,Urdu,چاند نگر پلانٹ کے ڈائریکٹر نے بتایا کہ بجلی کے کام کی وجہ سے ایک ہفتہ پیداوار آدھی رہے گی۔,factory_shutdown,Chandnagar,medium,1,reliable
+102,build,Urdu,شہری انتظامیہ نے تصدیق کی ہے کہ سیلاب کا پانی گل پور فیکٹری میں داخل ہو گیا ہے۔ فیکٹری چار ہفتے مکمل بند رہے گی۔,factory_shutdown,Gulpur,high,4,reliable
+103,build,Urdu,رحیم کوٹ فیکٹری کا اعلان: مشینوں کی صفائی کے باعث دو ہفتے پیداوار تھوڑی کم، یعنی ایک چوتھائی کم ہوگی۔,factory_shutdown,Rahimkot,low,2,reliable
+104,test,Urdu,زرباغ پلانٹ کے سرکاری شیڈول کے مطابق نئی مشینیں لگ رہی ہیں، پانچ ہفتے آدھی پیداوار ہوگی۔,factory_shutdown,Zarbagh,medium,5,reliable
+105,build,Urdu,فیس بک پر کسی نے لکھا ہے کہ نورآباد فیکٹری تین ہفتے بند ہے۔ فیکٹری کا کہنا ہے کہ کام معمول کے مطابق جاری ہے۔,factory_shutdown,Noorabad,high,3,unreliable
+106,test,Urdu,بریکنگ نیوز!!! گل پور فیکٹری پانچ ہفتے بند، پکی خبر ہے، سب کو بھیجیں اور فوراً مال اٹھا لیں!,factory_shutdown,Gulpur,high,5,unreliable
+107,build,Urdu,بازار میں بات ہو رہی ہے کہ ستارہ ٹاؤن فیکٹری دو ہفتے آدھا کام کرے گی۔ اس کا کوئی ثبوت نہیں۔,factory_shutdown,Sitara Town,medium,2,unreliable
+108,build,Urdu,ہائی وے پولیس کے مطابق نورآباد کا پل ٹوٹ گیا ہے۔ دو ہفتے ٹرکوں کے لیے راستہ مکمل بند ہے۔,transport_block,Noorabad,high,2,reliable
+109,test,Urdu,ٹرک یونین نے تحریری نوٹس دیا ہے کہ رحیم کوٹ کی طرف چار ہفتے کوئی مال بردار ٹرک نہیں چلے گا۔,transport_block,Rahimkot,high,4,reliable
+110,test,Urdu,زرباغ روڈ آفس کے مطابق سڑک پر چھوٹی مرمت ہے۔ دو ہفتے ٹرکوں کو معمولی تاخیر ہو سکتی ہے۔,transport_block,Zarbagh,low,2,reliable
+111,test,Urdu,روڈ اتھارٹی: ستارہ ٹاؤن روڈ پر کام جاری ہے، تین ہفتے صرف آدھے ٹرک گزر سکیں گے۔,transport_block,Sitara Town,medium,3,reliable
+112,build,Urdu,گل پور میں سرکاری تقریب کی وجہ سے ٹریفک پولیس نے ایک ہفتے کے لیے ٹرکوں کا داخلہ مکمل بند کر دیا ہے۔,transport_block,Gulpur,high,1,reliable
+113,test,Urdu,سیلاب سے چاند نگر کا راستہ بہہ گیا ہے۔ ہائی وے اتھارٹی نے پانچ ہفتے ہر قسم کی مال بردار ٹریفک بند کر دی ہے۔,transport_block,Chandnagar,high,5,reliable
+114,build,Urdu,محکمہ موسمیات کے مطابق رحیم کوٹ میں تین ہفتے ہلکی دھند رہے گی، ٹرک تھوڑی دیر سے پہنچیں گے۔,transport_block,Rahimkot,low,3,reliable
+115,build,Urdu,گل پور روڈ پر لینڈ سلائیڈ ہوئی ہے۔ سرکاری ٹیم کے مطابق راستہ تین ہفتے مکمل بند رہے گا۔,transport_block,Gulpur,high,3,reliable
+116,build,Urdu,ٹرانسپورٹ ڈیپارٹمنٹ کا اعلان: نورآباد ہائی وے کی مرمت کی وجہ سے چار ہفتے آدھے ٹرک روکے جائیں گے۔,transport_block,Noorabad,medium,4,reliable
+117,test,Urdu,شہری حکومت نے تصدیق کی ہے کہ زرباغ جانے والے آدھے ٹرک چار ہفتے چیک پوسٹوں پر روکے جائیں گے۔,transport_block,Zarbagh,medium,4,reliable
+118,test,Urdu,ایک وائس میسج میں کہا جا رہا ہے کہ چاند نگر کے تمام راستے چار ہفتے بند ہیں۔ پولیس کے مطابق راستے کھلے ہیں۔,transport_block,Chandnagar,high,4,unreliable
+119,build,Urdu,جلدی پڑھیں!!! رحیم کوٹ روڈ تین ہفتے بند ہو رہی ہے!! آج ہی سب آرڈر کر دیں ورنہ پچھتائیں گے!!!,transport_block,Rahimkot,high,3,unreliable
+120,test,Urdu,ایک ڈرائیور کہہ رہا تھا کہ شاید ستارہ ٹاؤن کے آدھے ٹرک دو ہفتے نہ چلیں۔ کسی دفتر نے کچھ نہیں کہا۔,transport_block,Sitara Town,medium,2,unreliable
